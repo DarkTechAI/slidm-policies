@@ -34,7 +34,7 @@ When you delete your account, the following data is **permanently removed**:
 
 If you are unable to sign in to delete your account, contact us at:
 
-**Email:** slidmapp@gmail.com
+**Email:** darktechdev@gmail.com
 
 Include the email address associated with your Google Sign-In so we can verify your identity and process the deletion.
 
